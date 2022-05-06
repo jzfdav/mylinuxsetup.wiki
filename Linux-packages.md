@@ -1,5 +1,5 @@
 # Required packages
-`darktable geeqie bat ripgrep fd fzf docker figlet htop`
+`darktable geeqie bat ripgrep fd fzf docker figlet htop exa`
 
 # Optional 
 `ttf-ms-win10-auto`
