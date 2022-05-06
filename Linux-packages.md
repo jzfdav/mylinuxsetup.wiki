@@ -5,3 +5,9 @@
 `ttf-ms-win10-auto`
 
 [Furtherance](https://flathub.org/apps/details/com.lakoliu.Furtherance)
+
+# Endeavour OS
+`yay -Syu `
+
+# Arch Linux
+`pacman -Syu `
