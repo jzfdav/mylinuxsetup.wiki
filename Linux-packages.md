@@ -4,7 +4,10 @@
 # Optional 
 `ttf-ms-win10-auto`
 
-[Furtherance](https://flathub.org/apps/details/com.lakoliu.Furtherance)
+# [MarkText](https://github.com/marktext/marktext)
+`yay -S marktext`
+
+#[Furtherance](https://flathub.org/apps/details/com.lakoliu.Furtherance)
 
 # Endeavour OS
 `yay -Syu `
